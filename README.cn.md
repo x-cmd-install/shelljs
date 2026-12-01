@@ -29,9 +29,9 @@ x install shelljs
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (4/10) — Found 9/22 approved changesets -- score normalized to 4
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -46,7 +46,7 @@ x install shelljs
 
 ## 流行度
 
-- **Star**: 14,397 · **Fork**: 772 · **开放 issue**: 652 · **贡献者**: 90
+- **Star**: 14,396 · **Fork**: 772 · **开放 issue**: 652 · **贡献者**: 90
 
 ## 累计统计
 
@@ -56,12 +56,12 @@ x install shelljs
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 10 | 0 | 2 | 0 |
-| last60d | 2026-10-01 | 0 | 3 | 25 | 0 | 2 | 4 |
-| 90d | 2026-09-01 | 0 | 4 | 30 | 1 | 2 | 5 |
-| last180d | 2026-06-03 | 0 | 7 | 33 | 1 | 2 | 6 |
-| 360d | 2025-12-05 | 0 | 19 | 37 | 1 | 3 | 19 |
-| last720d | 2024-12-10 | 4 | 57 | 37 | 12 | 5 | 68 |
+| 30d | 2026-11-01 | 0 | 0 | 10 | 0 | 2 | 0 |
+| last60d | 2026-10-02 | 0 | 3 | 25 | 0 | 2 | 4 |
+| 90d | 2026-09-02 | 0 | 4 | 30 | 1 | 2 | 5 |
+| last180d | 2026-06-04 | 0 | 7 | 33 | 1 | 2 | 6 |
+| 360d | 2025-12-06 | 0 | 19 | 37 | 1 | 3 | 19 |
+| last720d | 2024-12-11 | 4 | 57 | 37 | 12 | 5 | 68 |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ shelljs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T11:06:46Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:15:15Z._
