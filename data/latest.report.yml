@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.10.0"
   latestRelease: "v0.10.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:05:03Z
+  collectedAt: 2026-12-04T03:28:05Z
 timeline:
   created: 2012-03-02
   lastCommit: 2026-10-25
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2025-05-09
   lastPrerelease: 
 popularity:
-  star: 14398
+  star: 14397
   watcher: 162
   fork: 771
   release: 20
@@ -27,7 +27,7 @@ language:
 totalBytes: 362306
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 6
@@ -35,15 +35,15 @@ recent:
     openIssue: 2
     commit: 0
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
-    mergedPR: 3
+    mergedPR: 2
     openPR: 24
     closedIssue: 0
     openIssue: 2
     commit: 4
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
     mergedPR: 4
     openPR: 31
@@ -51,15 +51,15 @@ recent:
     openIssue: 2
     commit: 5
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 0
-    mergedPR: 7
+    mergedPR: 6
     openPR: 34
     closedIssue: 1
     openIssue: 2
     commit: 6
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 0
     mergedPR: 19
     openPR: 38
@@ -67,7 +67,7 @@ recent:
     openIssue: 3
     commit: 19
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 4
     mergedPR: 57
     openPR: 38
@@ -83,7 +83,7 @@ total:
   commit: 905
 ---
 path: /home/runner/.x-repo/github.com/shelljs/shelljs
-collectedAt: 2026-12-02T23:05:04Z
+collectedAt: 2026-12-04T03:28:06Z
 loc:
   JavaScript:
     code: 9080
