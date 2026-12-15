@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,395 · **Forks**: 773 · **Open issues**: 652 · **Contributors**: 90
+- **Stars**: 14,396 · **Forks**: 773 · **Open issues**: 652 · **Contributors**: 90
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 7 | 0 | 2 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 14 | 0 | 2 | 1 |
-| 90d | 2026-09-15 | 0 | 4 | 28 | 1 | 2 | 5 |
-| last180d | 2026-06-17 | 0 | 6 | 35 | 1 | 2 | 6 |
-| 360d | 2025-12-19 | 0 | 19 | 39 | 1 | 3 | 19 |
-| last720d | 2024-12-24 | 4 | 57 | 39 | 12 | 5 | 68 |
+| 30d | 2026-11-15 | 0 | 0 | 7 | 0 | 2 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 14 | 0 | 2 | 1 |
+| 90d | 2026-09-16 | 0 | 4 | 28 | 1 | 2 | 5 |
+| last180d | 2026-06-18 | 0 | 6 | 35 | 1 | 2 | 6 |
+| 360d | 2025-12-20 | 0 | 19 | 39 | 1 | 3 | 19 |
+| last720d | 2024-12-25 | 4 | 57 | 39 | 12 | 5 | 68 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for shelljs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:33:14Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:46:11Z._
