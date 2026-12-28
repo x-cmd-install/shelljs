@@ -14,13 +14,13 @@ x install shelljs
 
 ## Code insight
 
-Total: **15,599** lines of code across **103** files in the top 5 languages.
+Total: **15,799** lines of code across **105** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 9,080 | 1,550 | 1,507 | 88 |
-| Json | 6,519 | 0 | 0 | 2 |
-| Markdown | 0 | 1,318 | 472 | 4 |
+| JavaScript | 9,270 | 1,578 | 1,529 | 88 |
+| Json | 6,529 | 0 | 0 | 2 |
+| Markdown | 0 | 1,370 | 480 | 6 |
 | Text | 0 | 114 | 2 | 9 |
 
 ## OpenSSF Scorecard
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.10.0` (2025-05-09)
-- **Last commit**: 2026-10-25
+- **Last commit**: 2026-12-28
 
 ## Popularity
 
-- **Stars**: 14,393 · **Forks**: 778 · **Open issues**: 652 · **Contributors**: 90
+- **Stars**: 14,393 · **Forks**: 780 · **Open issues**: 652 · **Contributors**: 95
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 462 · **Open PRs**: 53 · **Closed issues**: 564 · **Open issues**: 88 · **Commits**: 905
+- **Releases**: 20 · **Merged PRs**: 471 · **Open PRs**: 51 · **Closed issues**: 567 · **Open issues**: 85 · **Commits**: 915
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 11 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 19 | 0 | 2 | 0 |
-| 90d | 2026-09-28 | 0 | 3 | 33 | 0 | 2 | 5 |
-| last180d | 2026-06-30 | 0 | 5 | 41 | 1 | 2 | 6 |
-| 360d | 2026-01-01 | 0 | 18 | 45 | 1 | 3 | 19 |
-| last720d | 2025-01-06 | 4 | 57 | 45 | 12 | 5 | 68 |
+| 30d | 2026-11-28 | 0 | 8 | 11 | 0 | 0 | 9 |
+| last60d | 2026-10-29 | 0 | 8 | 19 | 0 | 2 | 9 |
+| 90d | 2026-09-29 | 0 | 12 | 31 | 0 | 2 | 14 |
+| last180d | 2026-07-01 | 0 | 14 | 39 | 1 | 2 | 15 |
+| 360d | 2026-01-02 | 0 | 27 | 43 | 1 | 3 | 28 |
+| last720d | 2025-01-07 | 4 | 66 | 43 | 12 | 5 | 78 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for shelljs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:42:15Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:36:27Z._
