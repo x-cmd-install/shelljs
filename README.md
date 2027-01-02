@@ -14,11 +14,11 @@ x install shelljs
 
 ## Code insight
 
-Total: **15,988** lines of code across **105** files in the top 5 languages.
+Total: **16,073** lines of code across **105** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 9,459 | 1,585 | 1,550 | 88 |
+| JavaScript | 9,544 | 1,586 | 1,562 | 88 |
 | Json | 6,529 | 0 | 0 | 2 |
 | Markdown | 0 | 1,370 | 480 | 6 |
 | Text | 0 | 114 | 2 | 9 |
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.10.0` (2025-05-09)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2027-01-02
 
 ## Popularity
 
@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 477 · **Open PRs**: 49 · **Closed issues**: 571 · **Open issues**: 82 · **Commits**: 921
+- **Releases**: 20 · **Merged PRs**: 480 · **Open PRs**: 48 · **Closed issues**: 571 · **Open issues**: 82 · **Commits**: 924
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 12 | 8 | 1 | 0 | 15 |
-| last60d | 2026-11-02 | 0 | 13 | 13 | 1 | 2 | 15 |
-| 90d | 2026-10-03 | 0 | 17 | 28 | 1 | 2 | 20 |
-| last180d | 2026-07-05 | 0 | 20 | 37 | 2 | 2 | 21 |
-| 360d | 2026-01-06 | 0 | 33 | 41 | 2 | 3 | 34 |
-| last720d | 2025-01-11 | 4 | 72 | 41 | 12 | 5 | 84 |
+| 30d | 2026-12-03 | 0 | 15 | 7 | 1 | 0 | 18 |
+| last60d | 2026-11-03 | 0 | 16 | 12 | 1 | 2 | 18 |
+| 90d | 2026-10-04 | 0 | 19 | 27 | 1 | 2 | 23 |
+| last180d | 2026-07-06 | 0 | 23 | 36 | 2 | 2 | 24 |
+| 360d | 2026-01-07 | 0 | 36 | 40 | 2 | 3 | 37 |
+| last720d | 2025-01-12 | 4 | 75 | 40 | 12 | 5 | 87 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for shelljs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:02:58Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:32:31Z._
